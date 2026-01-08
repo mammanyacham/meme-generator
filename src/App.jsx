@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Main from '/src/components/main.jsx';
+import Main from '/src/components/Main.jsx';
 import Header  from './components/Headear';
 import './index.css';
 
